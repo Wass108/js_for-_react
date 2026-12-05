@@ -1,0 +1,40 @@
+.outils-relief { position: absolute; top: 16px; left: 124px; right: 66px; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; pointer-events: none; }
+.outils-relief button, .outils-relief label { pointer-events: auto; display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 36px; border: 1px solid #49667780; border-radius: 8px; background: #0a1b30e8; color: #f0f5f6; padding: 8px 10px; font-size: 12px; backdrop-filter: blur(10px); }
+.outils-relief button:disabled, .outils-relief label:has(input:disabled) { opacity: .5; }
+.outils-relief label { gap: 8px; }
+.outils-relief input { width: 80px; accent-color: #11f231; margin: 0; }
+.outils-relief output { min-width: 26px; font-family: 'Geist Mono', monospace; font-size: 11px; }
+.legende-relief { position: absolute; bottom: 70px; left: 16px; z-index: 2; display: flex; flex-wrap: wrap; gap: 8px 14px; padding: 8px 11px; border: 1px solid #49667780; border-radius: 8px; background: #0a1b30e8; color: #e1eaf0; font-size: 11px; pointer-events: none; }
+.legende-relief span { display: flex; align-items: center; gap: 5px; }
+.legende-relief i { width: 7px; height: 7px; border-radius: 50%; background: #11f231; }
+.legende-relief .ambre { background: #f6b94b; }
+.legende-relief .restreinte { background: #9bb4cd; }
+.carte-principale.mode-3d > .legende-hero, .carte-hero:has(.outils-relief) > .legende-hero { display: none; }
+.carte-principale.mode-3d .fiche-carte { bottom: 72px; }
+.carte-libre:has(.outils-relief) .maplibregl-ctrl-attrib { max-width: 100%; background: #071829e8 !important; color: #c0ccd5 !important; padding: 4px 8px; font-size: 9px !important; }
+.carte-libre:has(.outils-relief) .maplibregl-ctrl-attrib a { color: #e5ecf1 !important; }
+.chargement-relief { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 16px; background: #0616339c; color: white; font-size: 13px; pointer-events: none; }
+.chargement-relief .tunisie-svg { width: 85px; height: 135px; }
+.chargement-relief .silhouette-pays { fill: #11f23135; stroke: #11f231; stroke-width: .4; }
+.message-repli-relief { position: absolute; z-index: 2; top: 110px; left: 16px; max-width: calc(100% - 32px); border: 1px solid #526678; border-radius: 8px; padding: 8px 12px; background: #0a1b30eb; color: #d7e2eb; font-size: 12px; }
+.altitude-station, .fiche-carte > .altitude-station { color: var(--texte-doux); font-size: 11px; margin: 7px 0 10px; }
+.altitude-station strong { font-family: 'Geist Mono', monospace; font-weight: 500; }
+.maquette-indicative, .fiche-carte > .maquette-indicative { color: var(--texte-doux); font-size: 10px; line-height: 1.5; margin: 7px 0; }
+.carte-hero:has(.outils-relief) .station-hero { bottom: 72px; }
+.carte-hero:has(.outils-relief) .legende-relief { bottom: 245px; }
+.carte-principale:fullscreen, .carte-hero:fullscreen { width: 100vw; height: 100dvh; border-radius: 0; }
+@media (max-width: 1279px) {
+  .carte-principale.mode-3d .legende-relief { bottom: 390px; }
+}
+@media (max-width: 600px) {
+  .outils-relief { top: 60px; left: 16px; right: 60px; gap: 5px; }
+  .outils-relief button, .outils-relief label { min-height: 32px; padding: 6px 9px; }
+  .outils-relief label { flex-basis: 100%; justify-content: start; }
+  .outils-relief input { flex: 1; max-width: 140px; }
+  .carte-libre:has(.outils-relief) .maplibregl-ctrl-attrib { font-size: 8px !important; line-height: 1.3 !important; }
+  .carte-principale.mode-3d .fiche-carte { bottom: 80px; }
+  .carte-principale.mode-3d .legende-relief { bottom: 420px; gap: 6px 10px; font-size: 10px; }
+  .carte-hero:has(.outils-relief) .station-hero { bottom: 84px; }
+  .carte-hero:has(.outils-relief) .legende-relief { bottom: 315px; }
+  .message-repli-relief { top: 150px; }
+}
